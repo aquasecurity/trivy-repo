@@ -1,15 +1,15 @@
 Package: trivy
-Version: 0.76.2
+Version: 0.77.0
 Architecture: i386
 Maintainer: Aqua Security <oss@aquasec.com>
-Installed-Size: 159041
+Installed-Size: 159901
 Homepage: https://github.com/aquasecurity
 Priority: optional
 Section: 
-Filename: pool/main/t/trivy/trivy_0.76.2_i386.deb
-Size: 48229158
-SHA256: 85ea8123fb34620a6679e3e617f72eacf4de8faf0e30cb701d1f409a79db82ed
-SHA1: fe847cb9ae447d5c86a4e188168ac9e700b90e3b
-MD5sum: 32425d84fb600084e1692c9f2d06a31b
+Filename: pool/main/t/trivy/trivy_0.77.0_i386.deb
+Size: 48581070
+SHA256: bc17c511ca8a0eb1e2f96c455bbda63651a9310cd624cbcc52dcbac0ddbacfb3
+SHA1: cef6273c5f13f661e8123bc1acf68ff544e101c6
+MD5sum: ad49934c6e0a6a464f3552360a71e342
 Description: A Fast Vulnerability Scanner for Containers
 

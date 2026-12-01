@@ -1,37 +1,37 @@
 Origin: aquasecurity.github.io/trivy-repo/deb
 Label: github.io/aquasecurity
 Codename: generic
-Date: Thu, 05 Nov 2026 12:53:45 UTC
+Date: Tue, 01 Dec 2026 10:57:47 UTC
 Architectures: i386 amd64 arm64
 Components: main
 Description: Trivy repository
 MD5Sum:
- 4f865048774c80497533ef1c460eaa57 472 main/binary-i386/Packages
- dd47f5ca9eb1e0000c58b1f8db11ccc8 359 main/binary-i386/Packages.gz
+ e8c8d01a9eeb13cab499ea5214c4f147 472 main/binary-i386/Packages
+ cc04b348afae625142e5556bd8b22c9d 358 main/binary-i386/Packages.gz
  1ebcafd3074f837fbbc8ed505702646d 141 main/binary-i386/Release
- 41ad6a77a068e09dc01b1fc2f954c2f5 504 main/binary-amd64/Packages
- 298351a504f00a60a19da26e8696771d 372 main/binary-amd64/Packages.gz
+ d06095440c5b7cac1f9e6c5fe6d1b3c1 504 main/binary-amd64/Packages
+ 768ac378b036e0ab2e4ad909667b8285 373 main/binary-amd64/Packages.gz
  824e42f6b275e3aaa20f89400e2a57cf 142 main/binary-amd64/Release
- ac7fe5e9b8a08cb35484731234ffe8bc 474 main/binary-arm64/Packages
- 6c6c5b2aa1fcd26b434fea85774c286a 355 main/binary-arm64/Packages.gz
+ 668626894544315b207c555850e012c3 474 main/binary-arm64/Packages
+ 16d0d8916109d18b57eafb4481bd4517 361 main/binary-arm64/Packages.gz
  b14d524c9a1a144c61c8c2dd22898adb 142 main/binary-arm64/Release
 SHA1:
- 89c97a7dd01749f39dc7de2e2be2b6a69fca2d69 472 main/binary-i386/Packages
- 82d623990b5cece715f32db3181b9546f2366868 359 main/binary-i386/Packages.gz
+ 63dcdd767455d43a8ed6c64235054581fe92e521 472 main/binary-i386/Packages
+ 0c03feca62c8d82e7a313a77b2ceeb62a2827e33 358 main/binary-i386/Packages.gz
  1fced0281c7f7617829dce3ec71b8226167f6c51 141 main/binary-i386/Release
- c965d8252294136677f2fc1ea1767a83a198065f 504 main/binary-amd64/Packages
- 574cfd92ee1625c6e60711d4c3a4987673755654 372 main/binary-amd64/Packages.gz
+ 03bdcd561b14b2f3c09ad1bce216f33d9b200493 504 main/binary-amd64/Packages
+ 852eaae595675722b08268955535b49a244518f9 373 main/binary-amd64/Packages.gz
  ebf12139dd4253419e77480daf52716b936e7aed 142 main/binary-amd64/Release
- 1b0e453a2d153892a2d39959936ccc91cb27de59 474 main/binary-arm64/Packages
- 5cedf9c1c41e499ff870f84567f20695a7a70cb8 355 main/binary-arm64/Packages.gz
+ 552a14e872defe0fcf2dd8fd4e1243d0469a70d3 474 main/binary-arm64/Packages
+ a0510fd41ed0017b6a301ba829a1b2f6ea9f0d77 361 main/binary-arm64/Packages.gz
  72a9eaf1e37c42631d854b45bdfdeb6db0243e29 142 main/binary-arm64/Release
 SHA256:
- af1831776d9d8da89946a0f65dfd0a5aa781bbee4730bdeb3486c1faf2e14200 472 main/binary-i386/Packages
- 623263e6b32d84cf4ca4a41063e0d25a42351aea74a8d52be03cf030287f10e1 359 main/binary-i386/Packages.gz
+ ca3fd49fb1fc417ea3eaa811066677e40e047b7d1f2a48b94c7dfa299fc4be9d 472 main/binary-i386/Packages
+ 132c08547f88ada7e923450cacb93ccf43735dac6695f64d9ddba0b05c6eb755 358 main/binary-i386/Packages.gz
  f05eefd36b7a51031a7ec72662c4cda37883cc2ac0d059118f5395910e3591aa 141 main/binary-i386/Release
- 694b8101517bacfbde2dc6a02cbe80ddc79257a6ec9873dc1d4cead80da2d858 504 main/binary-amd64/Packages
- 21251dd87fa4c5cb799c22395759defa7dde29293710fceeabdfc13897261d04 372 main/binary-amd64/Packages.gz
+ f2be9ca4f2a5dc083f526335b71d6e716d56b80c117ff81373ab24a2c9c45cc5 504 main/binary-amd64/Packages
+ ff35603e96c0e2ffc75087b187d003c6de7fc149f324a09d653654148ef7f7fa 373 main/binary-amd64/Packages.gz
  651e3d6eeb51a43ebcde90f70ab9547ab92c8650f7a37e3cbd7efe7b4c56c82d 142 main/binary-amd64/Release
- 913db13b38b3cf6fc763d739b66d460645bdd1cafed586e4e853c5a706fca05e 474 main/binary-arm64/Packages
- f2e632f02f38d361d06f8d52ccb716cfb7fae5e9a71534b64a3ad06c4142bb2c 355 main/binary-arm64/Packages.gz
+ d46305c8f61dbb7c42684cb216315888c76ed7f57dff1f41d621d0a149eb41b9 474 main/binary-arm64/Packages
+ beb4863ff46bfaed5f2e9cabfd8967135f50e35511a13ed784f530df51738832 361 main/binary-arm64/Packages.gz
  b010fedc93a99be798db9dfa03bf5618f03dc8fbd96db0c73e4d0957b41902ff 142 main/binary-arm64/Release
